@@ -1,7 +1,8 @@
 import { Reveal } from '../common/AnimatedSection'
 import { SectionHeading } from '../common/SectionHeading'
 import { why } from '../../data/content'
-import team from '../../assets/images/workers_eng.jpg'
+import team from '../../assets/workers_eng.jpg'
+// import team from '../../assets/images/workers_eng.jpg'
 
 export default function WhyChooseUs() {
   return (
