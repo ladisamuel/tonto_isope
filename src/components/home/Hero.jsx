@@ -2,7 +2,7 @@ import { Link } from 'react-router-dom'
 import { motion } from 'framer-motion'
 import { ArrowRight, ShieldCheck, Globe } from 'lucide-react'
 import { Reveal } from '../common/AnimatedSection'
-import hero from '../../assets/images/hero_img.jpg'
+import hero from '../../assets/hero_img.jpg'
 
 export default function Hero() {
   return (

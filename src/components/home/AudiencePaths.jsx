@@ -1,8 +1,8 @@
 import { Link } from 'react-router-dom'
 import { Reveal } from '../common/AnimatedSection'
 import about from '../../assets/about.jpg'
-import employer from '../../assets/images/person1.jpg'
-import seeker from '../../assets/images/worker1.jpg'
+import employer from '../../assets/person1.jpg'
+import seeker from '../../assets/worker1.jpg'
 
 export default function AudiencePaths() {
   return (

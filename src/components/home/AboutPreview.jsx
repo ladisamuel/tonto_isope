@@ -3,7 +3,7 @@ import { Check } from 'lucide-react'
 import { Reveal } from '../common/AnimatedSection'
 import { SectionHeading } from '../common/SectionHeading'
 import { industries } from '../../data/content'
-import about from '../../assets/images/section1_meeting.jpg'
+import about from '../../assets/section1_meeting.jpg'
 
 export default function AboutPreview() {
   return (
