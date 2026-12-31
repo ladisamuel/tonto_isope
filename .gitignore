@@ -1,0 +1,11 @@
+node_modules/
+
+images/
+.vite/
+.env
+
+.git/
+
+
+# IDE
+.vscode

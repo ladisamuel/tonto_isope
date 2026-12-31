@@ -1,0 +1,39 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+@layer base {
+  body {
+    @apply bg-white font-sans text-ink;
+  }
+  h1,
+  h2,
+  h3 {
+    @apply font-head font-bold text-navy;
+  }
+}
+@layer components {
+  .wrap {
+    @apply mx-auto max-w-7xl px-5;
+  }
+  .sec {
+    @apply py-16;
+  }
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-lg px-5 py-3 text-sm font-semibold transition hover:-translate-y-0.5 hover:shadow-lg;
+  }
+  .blue {
+    @apply btn bg-royal text-white;
+  }
+  .gold {
+    @apply btn bg-gold text-navy;
+  }
+  .line {
+    @apply btn border border-navy/30 bg-white text-navy;
+  }
+  .card {
+    @apply rounded-xl border border-slate-200 bg-white p-5;
+  }
+  .field {
+    @apply mt-1 w-full rounded-lg border border-slate-300 bg-white p-3 text-sm;
+  }
+}
