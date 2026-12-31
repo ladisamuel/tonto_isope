@@ -7,7 +7,7 @@ export default function Logo() {
   return (
         <>
             <Link to="/">
-            <div className="flex items-center">
+            <div className="flex flex-wrap items-center">
                 <img src={logo} alt="Tonto Isope Global Services LTD" className="h-14" />
                 <div>
                 <p className="text-[rgb(6,43,104)] font-bold uppercase">tonto isope</p>

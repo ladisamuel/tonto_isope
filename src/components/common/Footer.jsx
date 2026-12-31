@@ -8,7 +8,7 @@ export default function Footer() {
       <div className="wrap grid gap-8 md:grid-cols-4">
         <div>
           <div className="bg-white p-2 mb-2 rounded-lg">
-            {/* <Logo /> */}
+            <Logo />
 
           </div>
           <p className="mt-2">
